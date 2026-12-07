@@ -1,58 +1,24 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:060a12,30:0d1321,60:0a1628,100:060a12&height=300&section=header&text=ROHIT%20MAURYA&fontSize=80&fontColor=00fff0&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Data%20Engineer%20%E2%80%A2%20Agentic%20AI%20Developer&descSize=18&descAlignY=58&descColor=7dd3fc&stroke=00fff0&strokeWidth=2" width="100%"/>
-
-<br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=00FFF0&center=true&vCenter=true&random=false&width=750&height=70&lines=🤖+Building+Agents+that+Think...;🔥+Engineering+Systems+that+Scale...;🧠+Turning+Data+into+Intelligence...;🚀+Agentic+AI+%7C+RAG+%7C+MLOps+%7C+LangChain...;💡+Open+to+Work+—+Let's+Build+Together!)](https://git.io/typing-svg)
-
-<br/>
-
-![Status](https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-00ff88?style=for-the-badge&labelColor=060a12&logo=statuspage&logoColor=00ff88)
-![Focus](https://img.shields.io/badge/FOCUS-Agentic%20AI-b16cff?style=for-the-badge&labelColor=060a12&logo=openai&logoColor=b16cff)
-![Location](https://img.shields.io/badge/BASE-Varanasi%20🇮🇳-00fff0?style=for-the-badge&labelColor=060a12)
-![Visitors](https://komarev.com/ghpvc/?username=HelloRohit26&color=00fff0&style=for-the-badge&label=PROFILE+VISITS)
-
-<br/>
-
-<a href="https://linkedin.com/in/rohitmaurya26">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=060a12"/>
-</a>
-&nbsp;
-<a href="mailto:rohitmaurya441865@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Mail%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=060a12"/>
-</a>
-&nbsp;
 <a href="https://github.com/HelloRohit26">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=060a12"/>
+  <img src="assets/hero.svg" width="100%" alt="Rohit Maurya: AI Engineer, Data Engineer and Agentic AI Developer. Open to work, based in Varanasi, India."/>
 </a>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/rohitmaurya26"><img src="https://img.shields.io/badge/LinkedIn-Connect-4B4BF5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=141414" alt="LinkedIn"/></a>
+<a href="https://main.d2xz8dkzw8fdwp.amplifyapp.com/"><img src="https://img.shields.io/badge/Portfolio-Visit-E5489A?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=141414" alt="Portfolio"/></a>
+<a href="mailto:rohitmaurya441865@gmail.com"><img src="https://img.shields.io/badge/Gmail-Mail%20Me-B6E36B?style=for-the-badge&logo=gmail&logoColor=141414&labelColor=141414" alt="Gmail"/></a>
+<a href="https://github.com/HelloRohit26"><img src="https://img.shields.io/badge/GitHub-Follow-EEF0FF?style=for-the-badge&logo=github&logoColor=white&labelColor=141414" alt="GitHub"/></a>
+<img src="https://komarev.com/ghpvc/?username=HelloRohit26&color=4B4BF5&style=for-the-badge&label=PROFILE+VISITS" alt="Profile visits"/>
 
 </div>
 
----
+<br/>
 
-```
-╔══════════════════════════════════════════════════════════════════════╗
-║  rohit@nexus:~$ ./boot_sequence.sh                                   ║
-║                                                                      ║
-║  [████████████████████████████████] 100% — SYSTEM ONLINE            ║
-║                                                                      ║
-║  role     →  AI Engineer / Data Engineer / Builder                   ║
-║  base     →  Varanasi, India 🇮🇳                                      ║
-║  focus    →  Agentic AI · RAG · MLOps · Multi-Agent Systems         ║
-║  stack    →  Python · Kafka · LangChain · FastAPI · Docker · AWS    ║
-║  status   →  [ OPEN_TO_WORK ] ██████████████████████ ACTIVE         ║
-║                                                                      ║
-╚══════════════════════════════════════════════════════════════════════╝
-```
+<img src="assets/h-about.svg" width="100%" alt="01 About me"/>
 
----
-
-## ⚡ About Me
-
-<table>
-<tr>
-<td valign="top" width="52%">
+<img src="assets/terminal.svg" width="100%" alt="Terminal: Rohit Maurya, AI Engineer / Data Engineer / Builder. Focus: Agentic AI, RAG, MLOps, Multi-Agent Systems. Stack: Python, Kafka, LangChain, FastAPI, Docker, AWS. Open to Data Engineer, AI Engineer and MLOps roles."/>
 
 ```python
 class RohitMaurya:
@@ -79,202 +45,80 @@ class RohitMaurya:
         return "Build it. Break it. Ship it. 🚀"
 ```
 
-</td>
-<td valign="top" width="48%">
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%"/>
 <br/>
-<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="100%"/>
 
-</td>
-</tr>
-</table>
+<img src="assets/h-projects.svg" width="100%" alt="02 Featured builds"/>
 
----
+<a href="https://github.com/HelloRohit26/EvolveAI-Self-Learning-AI-Agent">
+  <img src="assets/evolveai.svg" width="100%" alt="EvolveAI, a self-learning AI data analyst: LangGraph + Gemini, read-only SQL, live dashboards with 15 chart types over FastAPI SSE, ChromaDB memory, 124 offline tests. Benchmark: accuracy 6/8 to 8/8, tool calls 29 to 8.4, minutes per question 4.5 to 1.7, company-rules suite 1/10 to 10/10."/>
+</a>
 
-## 🐍 Eating My Contributions Live
+<p align="center">
+  <b>EvolveAI</b> → <a href="https://github.com/HelloRohit26/EvolveAI-Self-Learning-AI-Agent">Repo</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/HelloRohit26/HireGenie-AI-Recruitment-Platform"><img src="assets/card-hiregenie.svg" width="49%" alt="HireGenie AI: autonomous multi-agent hiring platform with JD intelligence, voice AI interviews and a live coding sandbox with AI proctoring."/></a>
+  <a href="https://github.com/HelloRohit26/RetailFlow_Project"><img src="assets/card-retailflow.svg" width="49%" alt="RetailFlow: end-to-end retail analytics pipeline with S3, Airflow, Snowflake, MLflow and Streamlit."/></a>
+</p>
+
+<p align="center">
+  <b>HireGenie AI</b> → <a href="http://98.130.129.118/">Live demo</a> · <a href="https://github.com/HelloRohit26/HireGenie-AI-Recruitment-Platform">Repo</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <b>RetailFlow</b> → <a href="https://github.com/HelloRohit26/RetailFlow_Project">Repo</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/HelloRohit26/PulseIQ"><img src="assets/card-pulseiq.svg" width="49%" alt="PulseIQ: real-time AI news intelligence with Kafka, DistilBERT sentiment and RAG chat with Gemini over ChromaDB."/></a>
+  <a href="https://www.linkedin.com/in/rohitmaurya26"><img src="assets/card-hire-me.svg" width="49%" alt="Your project could be next. Open to Data Engineer, AI Engineer and MLOps roles."/></a>
+</p>
+
+<p align="center">
+  <b>PulseIQ</b> → <a href="https://novaai.sbs">Live demo</a> · <a href="https://github.com/HelloRohit26/PulseIQ">Repo</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <b>Hiring?</b> → <a href="https://www.linkedin.com/in/rohitmaurya26">LinkedIn</a> · <a href="mailto:rohitmaurya441865@gmail.com">Mail</a>
+</p>
+
+<details>
+<summary><b>🗂️ More builds</b> (fraud detection, real estate pricing, multi-agent analyst, RAG, MCP, predictive maintenance)</summary>
+<br/>
+
+| Project | What it does | Stack |
+| :-- | :-- | :-- |
+| 🔴 [**FinSentinel**](https://github.com/HelloRohit26/FinSentinel---AI-Powered-Fraud-Detection-System) | Real-time fraud detection: streaming transactions via **Kafka → FastAPI → Isolation Forest → Gemini AI**, with AI-generated alert explanations | Kafka · FastAPI · Isolation Forest · Gemini · Docker |
+| 🟢 [**Urban Yield AI**](https://github.com/HelloRohit26/UrbanYield-AI-Powered-Real-Estate-Pricing-Engine) | Real estate pricing engine combining **LangChain agents**, **XGBoost** models and **TF-IDF** semantic search on PostgreSQL | LangChain · XGBoost · PostgreSQL · FastAPI |
+| 🟣 [**MultiAgent Data Analyst**](https://github.com/HelloRohit26/MultiAgent-Data-Analyst) | Orchestrated AI agents that write SQL, run queries, generate charts and narrate insights | LangChain Agents · SQL · Python |
+| 🟡 [**Hybrid RAG Chatbot**](https://github.com/HelloRohit26/Hybrid_RAG_Chatbot_Gemini) | RAG pipeline with dual retrieval (dense + sparse), Gemini reasoning core and a ChromaDB vector store | Gemini · ChromaDB · LangChain |
+| 🔵 [**MCP Neural Nexus**](https://github.com/HelloRohit26/MCP-Neural-Nexus) | Demo of **MCP**: connecting AI models to real-time data sources and APIs via a structured protocol | MCP · LLM · HTML |
+| ⚪ [**Predictive Maintenance**](https://github.com/HelloRohit26/Predictive-Maintenance-for-Industrial-Equipment-) | ML pipeline predicting equipment failures from sensor time-series data | Scikit-Learn · Time Series · Python |
+
+</details>
+
+<br/>
+
+<img src="assets/h-stack.svg" width="100%" alt="03 Tech arsenal"/>
+
+<img src="assets/stack.svg" width="100%" alt="Tech stack: Python, SQL, LangChain, LangGraph, Gemini API, OpenAI, HuggingFace, ChromaDB, Scikit-Learn, XGBoost, MLflow, Apache Kafka, Airflow, Apache Spark, Snowflake, PostgreSQL, Power BI, AWS, Docker, FastAPI, Git, HTML5"/>
+
+<br/>
+
+<img src="assets/h-stats.svg" width="100%" alt="04 GitHub activity"/>
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HelloRohit26/HelloRohit26/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HelloRohit26/HelloRohit26/output/github-contribution-grid-snake.svg"/>
-  <img alt="github-snake" src="https://raw.githubusercontent.com/HelloRohit26/HelloRohit26/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+  <img alt="Snake eating my contribution grid" src="https://raw.githubusercontent.com/HelloRohit26/HelloRohit26/output/github-contribution-grid-snake.svg" width="100%"/>
 </picture>
 
-</div>
-
----
-
-## 📊 Live Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HelloRohit26&bg_color=060a12&color=00fff0&line=00ff88&point=b16cff&area=true&area_color=00fff020&hide_border=true&custom_title=Rohit's%20Live%20Contribution%20Graph&radius=6" width="100%"/>
+<img src="https://raw.githubusercontent.com/HelloRohit26/HelloRohit26/output/github-stats.svg" width="100%" alt="Animated GitHub stats: contributions, current and longest streak, public repos and top languages (rebuilt every 12 hours by a GitHub Action)"/>
 
 </div>
 
----
+<br/>
 
-## 📈 GitHub Intelligence
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=HelloRohit26&show_icons=true&theme=tokyonight&hide_border=true&bg_color=060a12&title_color=00fff0&icon_color=00ff88&text_color=94a3b8&ring_color=b16cff&border_radius=12&include_all_commits=true&count_private=true" width="48%"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HelloRohit26&layout=compact&theme=tokyonight&hide_border=true&bg_color=060a12&title_color=00fff0&text_color=94a3b8&border_radius=12&langs_count=8" width="40%"/>
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=HelloRohit26&theme=tokyonight&hide_border=true&background=060a12&ring=00fff0&fire=00ff88&currStreakLabel=00fff0&sideLabels=64748b&dates=475569&border_radius=12" width="62%"/>
-
-</div>
-
----
-
-## 🏆 Trophy Wall
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=HelloRohit26&theme=radical&no-frame=true&margin-w=6&margin-h=6&column=7" width="100%"/>
-
-</div>
-
----
-
-## 🛠️ Tech Arsenal
-
-<div align="center">
-
-**⚡ Languages**
-
-![Python](https://img.shields.io/badge/Python-060a12?style=for-the-badge&logo=python&logoColor=00fff0)
-![SQL](https://img.shields.io/badge/SQL-060a12?style=for-the-badge&logo=postgresql&logoColor=00fff0)
-![HTML5](https://img.shields.io/badge/HTML5-060a12?style=for-the-badge&logo=html5&logoColor=00fff0)
-
-**🧠 AI / ML / LLM**
-
-![LangChain](https://img.shields.io/badge/LangChain-060a12?style=for-the-badge&logo=chainlink&logoColor=00ff88)
-![Gemini](https://img.shields.io/badge/Gemini_API-060a12?style=for-the-badge&logo=google&logoColor=00ff88)
-![OpenAI](https://img.shields.io/badge/OpenAI-060a12?style=for-the-badge&logo=openai&logoColor=00ff88)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-060a12?style=for-the-badge&logo=huggingface&logoColor=00ff88)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-060a12?style=for-the-badge&logo=scikit-learn&logoColor=00ff88)
-![XGBoost](https://img.shields.io/badge/XGBoost-060a12?style=for-the-badge&logo=xgboost&logoColor=00ff88)
-![MLflow](https://img.shields.io/badge/MLflow-060a12?style=for-the-badge&logo=mlflow&logoColor=00ff88)
-
-**🔧 Data Engineering**
-
-![Kafka](https://img.shields.io/badge/Apache_Kafka-060a12?style=for-the-badge&logo=apachekafka&logoColor=b16cff)
-![Airflow](https://img.shields.io/badge/Airflow-060a12?style=for-the-badge&logo=apacheairflow&logoColor=b16cff)
-![Spark](https://img.shields.io/badge/Apache_Spark-060a12?style=for-the-badge&logo=apachespark&logoColor=b16cff)
-![Snowflake](https://img.shields.io/badge/Snowflake-060a12?style=for-the-badge&logo=snowflake&logoColor=b16cff)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-060a12?style=for-the-badge&logo=postgresql&logoColor=b16cff)
-![Power BI](https://img.shields.io/badge/Power_BI-060a12?style=for-the-badge&logo=powerbi&logoColor=b16cff)
-
-**☁️ Cloud & DevOps**
-
-![AWS](https://img.shields.io/badge/AWS-060a12?style=for-the-badge&logo=amazonaws&logoColor=ff9a3c)
-![Docker](https://img.shields.io/badge/Docker-060a12?style=for-the-badge&logo=docker&logoColor=ff9a3c)
-![FastAPI](https://img.shields.io/badge/FastAPI-060a12?style=for-the-badge&logo=fastapi&logoColor=ff9a3c)
-![Git](https://img.shields.io/badge/Git-060a12?style=for-the-badge&logo=git&logoColor=ff9a3c)
-![VS Code](https://img.shields.io/badge/VS_Code-060a12?style=for-the-badge&logo=visualstudiocode&logoColor=ff9a3c)
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔴 FinSentinel
-> `Real-Time Fraud Detection Pipeline`
-
-Streaming transactions via **Kafka → FastAPI → Isolation Forest → Gemini AI**. Sub-second anomaly detection with AI-generated alert explanations.
-
-```
-Kafka  •  FastAPI  •  Isolation Forest
-Gemini API  •  Docker  •  Python
-```
-
-</td>
-<td width="50%" valign="top">
-
-### 🟢 Urban Yield AI
-> `Real Estate Intelligence Platform`
-
-End-to-end pricing engine combining **LangChain agents**, **XGBoost models**, and **TF-IDF semantic search** on PostgreSQL.
-
-```
-LangChain  •  XGBoost  •  PostgreSQL
-TF-IDF  •  FastAPI  •  Python
-```
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🟣 MultiAgent Data Analyst
-> `Autonomous SQL + Visualization System`
-
-Orchestrated AI agents that write SQL, execute queries, generate charts, and narrate insights autonomously.
-
-```
-LangChain Agents  •  SQL  •  Python
-Visualization  •  Orchestration
-```
-
-</td>
-<td width="50%" valign="top">
-
-### 🟡 Hybrid RAG Chatbot
-> `Context-Aware AI Assistant`
-
-Production RAG pipeline — dual retrieval (dense + sparse), Gemini reasoning core, ChromaDB vector store.
-
-```
-Gemini API  •  ChromaDB  •  RAG
-Vector DB  •  LangChain  •  Python
-```
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔵 MCP Neural Nexus
-> `Model Context Protocol Demo`
-
-Live demo of **MCP** — connecting AI models to real-time data sources and APIs via structured protocol.
-
-```
-MCP Protocol  •  LLM  •  HTML
-API Integration  •  Real-time
-```
-
-</td>
-<td width="50%" valign="top">
-
-### ⚪ Predictive Maintenance
-> `Industrial Failure Forecasting`
-
-ML pipeline predicting equipment failures using sensor time-series data to reduce unplanned downtime.
-
-```
-Scikit-Learn  •  Time Series  •  Python
-Data Science  •  Feature Engineering
-```
-
-</td>
-</tr>
-</table>
-
----
-
-## 🎯 Roadmap
+<img src="assets/h-roadmap.svg" width="100%" alt="05 Roadmap"/>
 
 ```python
 roadmap = {
@@ -301,12 +145,8 @@ currently_learning = [
 # Open to: Data Engineer | AI Engineer | MLOps | ML Engineer roles
 ```
 
----
+<br/>
 
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=500&color=64748B&center=true&vCenter=true&width=600&height=40&lines=Thanks+for+visiting+my+profile+👋;Let's+connect+and+build+something+amazing!;Open+to+Data+Engineer+%7C+AI+Engineer+roles+🚀)](https://git.io/typing-svg)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:060a12,40:0a1628,100:0d1321&height=130&section=footer&text=Let's+build+something+that+matters.&fontSize=18&fontColor=00fff0&animation=twinkling&fontAlignY=68" width="100%"/>
-
-</div>
+<a href="https://www.linkedin.com/in/rohitmaurya26">
+  <img src="assets/footer.svg" width="100%" alt="Let's build something that matters. Thanks for visiting."/>
+</a>

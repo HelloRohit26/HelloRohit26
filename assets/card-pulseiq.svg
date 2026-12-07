@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img" aria-label="PulseIQ: real-time AI news intelligence. Kafka news stream, DistilBERT sentiment, entity threat web, and RAG chat with Gemini over ChromaDB.">
+<title>PulseIQ: real-time AI news intelligence. Kafka news stream, DistilBERT sentiment, entity threat web, and RAG chat with Gemini over ChromaDB.</title>
+<style>
+    .f { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .m { font-family: 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; font-variant-ligatures: none; }
+    .up { animation: up .8s cubic-bezier(.22,1,.36,1) backwards; }
+    @keyframes up { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .ping { transform-box: fill-box; transform-origin: center; animation: ping 1.8s ease-out infinite; }
+    @keyframes ping { from { transform: scale(.6); opacity: .8; } to { transform: scale(2.6); opacity: 0; } }
+    .spin { transform-box: fill-box; transform-origin: center; animation: spin 14s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .flow { animation: flow 1.2s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -24; } }
+
+    .ln { stroke-dasharray: 560; animation: ln 4s cubic-bezier(.65,0,.35,1) infinite; }
+    @keyframes ln { 0% { stroke-dashoffset: 560; } 55%,85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -560; } }
+    .tk { animation: tk 9s linear infinite; }
+    @keyframes tk { to { transform: translateX(-300px); } }
+
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="18" y="18" width="570" height="390" rx="22" fill="#141414"/><rect x="10" y="10" width="570" height="390" rx="22" fill="#FFFFFF" stroke="#141414" stroke-width="3" />
+<path d="M10 32 a22 22 0 0 1 22 -22 h526 a22 22 0 0 1 22 22 v104 h-570 z" fill="#E5489A" stroke="#141414" stroke-width="3"/>
+<clipPath id="hc"><rect x="190" y="22" width="260" height="104" rx="10"/></clipPath><rect x="190" y="22" width="260" height="104" rx="10" fill="#141414"/><g clip-path="url(#hc)"><path class="ln" d="M196 96 L222 84 L244 90 L266 62 L288 72 L310 48 L334 58 L358 40 L382 66 L406 44 L444 36" fill="none" stroke="#B6E36B" stroke-width="3.5" stroke-linejoin="round"/><g class="tk m" font-size="12" font-weight="700"><text x="200" y="118" fill="#B6E36B">NIFTY ▲</text><text x="260" y="118" fill="#FFFFFF">RBI ●</text><text x="320" y="118" fill="#E5489A">OIL ▼</text><text x="380" y="118" fill="#B6E36B">TECH ▲</text><text x="440" y="118" fill="#FFFFFF">FED ●</text><text x="500" y="118" fill="#B6E36B">NIFTY ▲</text><text x="560" y="118" fill="#FFFFFF">RBI ●</text><text x="620" y="118" fill="#E5489A">OIL ▼</text><text x="680" y="118" fill="#B6E36B">TECH ▲</text><text x="740" y="118" fill="#FFFFFF">FED ●</text></g></g>
+<text class="m" x="38" y="50" font-size="15" font-weight="800" fill="#FFFFFF">04 / STREAMING</text>
+<g><rect x="472" y="30" width="80" height="28" rx="14" fill="#141414"/><circle class="ping" cx="490" cy="44" r="5" fill="#B6E36B"/><circle cx="490" cy="44" r="5" fill="#B6E36B"/><text class="m" x="502" y="49" font-size="13" font-weight="700" fill="#FFFFFF">LIVE</text></g>
+<text class="f" x="38" y="186" font-size="38" font-weight="800" fill="#141414" letter-spacing="-1">PulseIQ</text>
+<text class="f" x="38" y="216" font-size="18" font-weight="700" fill="#4B4BF5">Real-time AI news intelligence</text>
+<rect x="40" y="240" width="10" height="10" rx="2" fill="#E5489A" stroke="#141414" stroke-width="2"/><text class="f" x="60" y="250" font-size="17" fill="#141414" fill-opacity=".84">Kafka news stream → DistilBERT sentiment</text>
+<rect x="40" y="270" width="10" height="10" rx="2" fill="#E5489A" stroke="#141414" stroke-width="2"/><text class="f" x="60" y="280" font-size="17" fill="#141414" fill-opacity=".84">Entity threat web + temporal backtesting</text>
+<rect x="40" y="300" width="10" height="10" rx="2" fill="#E5489A" stroke="#141414" stroke-width="2"/><text class="f" x="60" y="310" font-size="17" fill="#141414" fill-opacity=".84">RAG chat with Gemini over ChromaDB</text>
+<g><rect x="38" y="340" width="56" height="26" rx="13.0" fill="#EEF0FF" stroke="#141414" stroke-width="2"/><text x="66.0" y="357.32" text-anchor="middle" class="m" font-size="12" font-weight="700" fill="#141414">Kafka</text></g>
+<g><rect x="102" y="340" width="70" height="26" rx="13.0" fill="#EEF0FF" stroke="#141414" stroke-width="2"/><text x="137.0" y="357.32" text-anchor="middle" class="m" font-size="12" font-weight="700" fill="#141414">FastAPI</text></g>
+<g><rect x="180" y="340" width="78" height="26" rx="13.0" fill="#EEF0FF" stroke="#141414" stroke-width="2"/><text x="219.0" y="357.32" text-anchor="middle" class="m" font-size="12" font-weight="700" fill="#141414">ChromaDB</text></g>
+<g><rect x="266" y="340" width="63" height="26" rx="13.0" fill="#EEF0FF" stroke="#141414" stroke-width="2"/><text x="297.5" y="357.32" text-anchor="middle" class="m" font-size="12" font-weight="700" fill="#141414">Gemini</text></g>
+<g><rect x="337" y="340" width="56" height="26" rx="13.0" fill="#EEF0FF" stroke="#141414" stroke-width="2"/><text x="365.0" y="357.32" text-anchor="middle" class="m" font-size="12" font-weight="700" fill="#141414">React</text></g>
+</svg>

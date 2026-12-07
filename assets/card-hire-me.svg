@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img" aria-label="Your project could be next. Open to Data Engineer, AI Engineer and MLOps roles.">
+<title>Your project could be next. Open to Data Engineer, AI Engineer and MLOps roles.</title>
+<style>
+    .f { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .m { font-family: 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; font-variant-ligatures: none; }
+    .up { animation: up .8s cubic-bezier(.22,1,.36,1) backwards; }
+    @keyframes up { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .ping { transform-box: fill-box; transform-origin: center; animation: ping 1.8s ease-out infinite; }
+    @keyframes ping { from { transform: scale(.6); opacity: .8; } to { transform: scale(2.6); opacity: 0; } }
+    .spin { transform-box: fill-box; transform-origin: center; animation: spin 14s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .flow { animation: flow 1.2s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -24; } }
+
+    .bob { animation: bob 2.4s ease-in-out infinite alternate; }
+    @keyframes bob { to { transform: translateY(-8px); } }
+
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="18" y="18" width="570" height="390" rx="22" fill="#E5489A"/><rect x="10" y="10" width="570" height="390" rx="22" fill="#141414" stroke="#141414" stroke-width="3" />
+<text class="m" x="38" y="50" font-size="15" font-weight="800" fill="#B6E36B">05 / NEXT</text>
+<polygon class="spin" points="534.0,78.0 514.1,83.9 524.0,102.0 505.9,92.1 500.0,112.0 494.1,92.1 476.0,102.0 485.9,83.9 466.0,78.0 485.9,72.1 476.0,54.0 494.1,63.9 500.0,44.0 505.9,63.9 524.0,54.0 514.1,72.1" fill="#B6E36B" stroke="#141414" stroke-width="2.5" stroke-linejoin="round"/>
+<text class="f" x="38" y="176" font-size="44" font-weight="800" fill="#FFFFFF" letter-spacing="-1">Your project</text>
+<text class="f" x="38" y="228" font-size="44" font-weight="800" fill="#E5489A" letter-spacing="-1">could be next.</text>
+<text class="f" x="38" y="276" font-size="18" fill="#FFFFFF" fill-opacity=".8">Open to Data Engineer · AI Engineer · MLOps roles</text>
+<g class="bob"><rect x="44" y="318" width="250" height="48" rx="24" fill="#E5489A"/><rect x="38" y="312" width="250" height="48" rx="24" fill="#B6E36B" stroke="#FFFFFF" stroke-width="2.5"/><text class="m" x="163" y="342" text-anchor="middle" font-size="16" font-weight="800" fill="#141414">let's talk  →</text></g>
+</svg>

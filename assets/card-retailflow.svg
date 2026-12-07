@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img" aria-label="RetailFlow: end-to-end retail analytics pipeline. S3, Airflow, Snowflake, MLflow and a Streamlit dashboard, all in Docker.">
+<title>RetailFlow: end-to-end retail analytics pipeline. S3, Airflow, Snowflake, MLflow and a Streamlit dashboard, all in Docker.</title>
+<style>
+    .f { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .m { font-family: 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; font-variant-ligatures: none; }
+    .up { animation: up .8s cubic-bezier(.22,1,.36,1) backwards; }
+    @keyframes up { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .ping { transform-box: fill-box; transform-origin: center; animation: ping 1.8s ease-out infinite; }
+    @keyframes ping { from { transform: scale(.6); opacity: .8; } to { transform: scale(2.6); opacity: 0; } }
+    .spin { transform-box: fill-box; transform-origin: center; animation: spin 14s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .flow { animation: flow 1.2s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -24; } }
+
+    .rp { animation: rp 4.5s cubic-bezier(.65,0,.35,1) infinite; }
+    @keyframes rp { 0% { transform: translateX(0); } 100% { transform: translateX(424px); } }
+    .rn { transform-box: fill-box; transform-origin: center; animation: rn 4.5s ease-out infinite; }
+    .q2 { animation-delay: 1.1s; } .q3 { animation-delay: 2.2s; } .q4 { animation-delay: 3.3s; } .q5 { animation-delay: 4.4s; }
+    @keyframes rn { 0% { transform: scale(1.15); } 15%,100% { transform: scale(1); } }
+
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="18" y="18" width="570" height="390" rx="22" fill="#141414"/><rect x="10" y="10" width="570" height="390" rx="22" fill="#FFFFFF" stroke="#141414" stroke-width="3" />
+<path d="M10 32 a22 22 0 0 1 22 -22 h526 a22 22 0 0 1 22 22 v104 h-570 z" fill="#B6E36B" stroke="#141414" stroke-width="3"/>
+<line class="flow" x1="70" y1="94" x2="500" y2="94" stroke="#141414" stroke-width="3" stroke-dasharray="8 4"/><g class="rn q1"><circle cx="70" cy="94" r="15" fill="#FFFFFF" stroke="#141414" stroke-width="2.5"/></g><text class="m" x="70" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#141414">S3</text><g class="rn q2"><circle cx="176" cy="94" r="15" fill="#FFFFFF" stroke="#141414" stroke-width="2.5"/></g><text class="m" x="176" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#141414">Airflow</text><g class="rn q3"><circle cx="282" cy="94" r="15" fill="#FFFFFF" stroke="#141414" stroke-width="2.5"/></g><text class="m" x="282" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#141414">Snowflake</text><g class="rn q4"><circle cx="388" cy="94" r="15" fill="#FFFFFF" stroke="#141414" stroke-width="2.5"/></g><text class="m" x="388" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#141414">MLflow</text><g class="rn q5"><circle cx="494" cy="94" r="15" fill="#FFFFFF" stroke="#141414" stroke-width="2.5"/></g><text class="m" x="494" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#141414">Streamlit</text><g class="rp"><rect x="62" y="86" width="16" height="16" rx="4" fill="#E5489A" stroke="#141414" stroke-width="2.5"/></g>
+<text class="m" x="38" y="50" font-size="15" font-weight="800" fill="#141414">03 / DATA ENG</text>
+<text class="f" x="38" y="186" font-size="38" font-weight="800" fill="#141414" letter-spacing="-1">RetailFlow</text>
+<text class="f" x="38" y="216" font-size="18" font-weight="700" fill="#4B4BF5">End-to-end retail analytics pipeline</text>
+<rect x="40" y="240" width="10" height="10" rx="2" fill="#B6E36B" stroke="#141414" stroke-width="2"/><text class="f" x="60" y="250" font-size="17" fill="#141414" fill-opacity=".84">S3 → Airflow → Snowflake warehouse</text>
+<rect x="40" y="270" width="10" height="10" rx="2" fill="#B6E36B" stroke="#141414" stroke-width="2"/><text class="f" x="60" y="280" font-size="17" fill="#141414" fill-opacity=".84">Random Forest models tracked in MLflow</text>
+<rect x="40" y="300" width="10" height="10" rx="2" fill="#B6E36B" stroke="#141414" stroke-width="2"/><text class="f" x="60" y="310" font-size="17" fill="#141414" fill-opacity=".84">Streamlit KPI dashboard, CI on GitHub Actions</text>
+<g><rect x="38" y="340" width="70" height="26" rx="13.0" fill="#EEF0FF" stroke="#141414" stroke-width="2"/><text x="73.0" y="357.32" text-anchor="middle" class="m" font-size="12" font-weight="700" fill="#141414">Airflow</text></g>
+<g><rect x="116" y="340" width="85" height="26" rx="13.0" fill="#EEF0FF" stroke="#141414" stroke-width="2"/><text x="158.5" y="357.32" text-anchor="middle" class="m" font-size="12" font-weight="700" fill="#141414">Snowflake</text></g>
+<g><rect x="209" y="340" width="63" height="26" rx="13.0" fill="#EEF0FF" stroke="#141414" stroke-width="2"/><text x="240.5" y="357.32" text-anchor="middle" class="m" font-size="12" font-weight="700" fill="#141414">MLflow</text></g>
+<g><rect x="280" y="340" width="63" height="26" rx="13.0" fill="#EEF0FF" stroke="#141414" stroke-width="2"/><text x="311.5" y="357.32" text-anchor="middle" class="m" font-size="12" font-weight="700" fill="#141414">Docker</text></g>
+<g><rect x="351" y="340" width="63" height="26" rx="13.0" fill="#EEF0FF" stroke="#141414" stroke-width="2"/><text x="382.5" y="357.32" text-anchor="middle" class="m" font-size="12" font-weight="700" fill="#141414">Python</text></g>
+</svg>
